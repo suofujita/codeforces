@@ -1,0 +1,7 @@
+Để sửa, bạn bấm Ctrl+Shift+P, chọn C/C++: 
+Select IntelliSense Configuration, 
+rồi chọn mục có g++.exe nằm trong thư mục msys64. 
+Nếu danh sách không có mục đó thì bạn vào 
+C/C++: Edit Configurations (UI) và gõ tay
+Compiler path (gõ where g++ trong terminal 
+để lấy đường dẫn). Xong thì reload VS Code là hết gạch đỏ.

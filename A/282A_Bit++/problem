@@ -1,0 +1,13 @@
+A. Bit++ (giới hạn 1 giây, 256 MB)
+
+Ngôn ngữ Bit++ chỉ có đúng một biến là x và hai phép toán:
+• ++ làm x tăng 1
+• -- làm x giảm 1
+
+Mỗi câu lệnh gồm đúng một phép toán và biến x, viết liền không có dấu cách, nên chỉ chứa các ký tự +, -, X. Phép toán có thể đứng trước hoặc sau X, ví dụ X++, ++X, X--, --X.
+
+Một chương trình là một dãy câu lệnh, chạy lần lượt từng câu. Ban đầu x = 0. Bạn cần tìm giá trị cuối cùng của x.
+
+Input: Dòng đầu là số n (1 ≤ n ≤ 150), là số câu lệnh. n dòng tiếp theo, mỗi dòng là một câu lệnh.
+
+Output: In ra giá trị cuối cùng của x.
